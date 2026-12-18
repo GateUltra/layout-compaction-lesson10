@@ -1,0 +1,17 @@
+lc|0|x|Right on the limit. Fourteen across, with thirty percent of the area saved.|正好到达下限。现在宽十四格，面积省了百分之三十。
+lc|0|short|Both gaps must read one. Move the right wall a little further left.|两段间距都要变成一。再把右边界往左推一点。
+lc|0|y|All three bases line up. Look at the wire before you judge the area.|三座楼的底边都对齐了。先看看那根导线，再判断面积。
+lc|0|down|Bring all three buildings down to the same baseline.|再向下推，让三座楼的底边都落到同一条基线上。
+lc|1|wire|That's it. The wire now covers the entire width of the cells.|对了。现在这根导线已经覆盖了全部模块的水平跨度。
+lc|1|end|Check the far edge of C. Your golden line should end there.|看一下模块 C 最右边的边界。金线要一直拉到那里。
+lc|1|stop|Hold it there. One more step would take away the last unit of clearance.|到这里就该停了。再往前一步，最后一格间距也会消失。
+lc|0|pass|Both checks pass. You've saved about eighteen percent of the original footprint.|两项检查都通过了。和起点相比，你省下了大约百分之十八的面积。
+lc|0|win|Excellent. Your smaller plan meets the spacing rule and keeps the wire aligned.|很好。更紧凑的方案满足了间距规则，导线也对齐了。
+lc|0|a5|Five percent saved.|已节省百分之五。
+lc|0|a10|Ten percent saved.|已节省百分之十。
+lc|0|a15|Fifteen percent saved.|已节省百分之十五。
+lc|0|a20|Twenty percent saved.|已节省百分之二十。
+lc|0|a25|Twenty five percent saved.|已节省百分之二十五。
+lc|0|a30|Thirty percent saved.|已节省百分之三十。
+lc|0|a18|About eighteen percent saved.|比起点省了约百分之十八。
+lc|0|a24|About twenty four percent saved.|比起点省了约百分之二十四。

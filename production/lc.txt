@@ -1,0 +1,60 @@
+#0|A city on silicon|硅片上的城市
+Imagine that you're the mayor of this tiny city, built on a single piece of silicon.|假设你是这座微型城市的市长，整座城市都建在一小片硅上。
+Three buildings are already in place, and a golden wire runs along the skyline.|三座大楼已经就位，金色的导线沿着城市上空横穿过去。
+The buildings work perfectly well, but those empty streets are expensive.|每座楼的功能都很完善，可楼与楼之间空了好几条街，这些空地也要花钱。
+How much land could you give back without even touching the size of a building?|如果每座楼的尺寸都不能变，你觉得有多少土地可以省下来？
+That's the puzzle behind sequential layout compaction.|这就是今天要动手解决的问题，顺序式版图压缩。
+#0|Draw the smallest box|量出最小包围盒
+Let's tip the city into a plan view and draw a tight box around everything.|把城市转到俯视角度，沿着所有对象的最外侧画一个紧贴边缘的矩形。
+The chip gives us twenty four units by ten, but we only measure the occupied span.|芯片给了我们二十四乘十的空间，这次只量实际占用的范围。
+Start at the bottom of C, and stop at the thin wire above it.|从模块 C 的底边开始往上量，量到最上面那根细细的导线为止。
+That's six units high and twenty across, giving us a hundred and twenty square units.|高度是六格，宽度是二十格，初始包围盒的面积就是一百二十平方格。
+Keep that number handy, because it's our reference for every saving we report.|请记住这个起点，接下来每一次计算节省比例，都要用它来做比较。
+#0|Push the east wall|向左推右边界
+For our first pass, lock every vertical coordinate and move only along the horizontal axis.|第一轮，把所有对象的纵坐标锁住，只准沿水平方向移动。
+Can you see the two gaps between the buildings, each four grid units wide?|留意楼与楼之间的两块空地，看出来了吗，每块空地都占了四格。
+The rule says that each street must keep at least one unit of breathing room.|设计规则规定，两个相邻模块之间，至少要留出一格空隙。
+Take the gold handle on the right and slide it left until both streets reach that limit.|抓住右侧的金色把手向左推，试着让两段空隙同时达到这个下限。
+Watch the two rulers as you move, and let go when both read one.|一边推一边观察两把标尺，等两个读数都变成一，就可以松手了。
+#0|Why fourteen?|为什么是十四格
+Read the skyline from left to right, starting with the fixed edge of A.|现在从左往右读一遍这座城市的轮廓，先看模块 A 固定的左边界。
+Four units of building and one of clearance put the start of B at five.|楼本身占四格，再留出一格空隙，模块 B 的左边界最早只能放在第五格。
+Repeat that argument, and C starts at ten and ends at fourteen.|照这个方法再推一次，模块 C 就从第十格开始，到第十四格结束。
+That chain of minimum distances is exactly what a constraint graph captures.|这种由最小距离依次传递形成的链条，正是约束图所描述的关系。
+The area is down to eighty four, and the buildings haven't lost a single square.|包围盒面积降到了八十四平方格，三座楼本身的面积却一格也没有少。
+#0|Change direction|换个方向再压一次
+Now freeze those horizontal positions, because the second pass will use the new layout.|现在固定刚刚得到的横坐标，第二轮要从这个新布局出发。
+Look straight down the columns and you'll see that no two buildings share a column.|沿着每一列往下看，你会发现，现在没有任何两座楼占用同一列。
+Each building can travel all the way to the baseline without running into another one.|所以每座楼都能一路移到基线，中途不会撞到其他楼。
+Slide the vertical handle down to bring all three lower edges to zero.|请把竖向把手向下拖，直到三个模块的底边都对齐到零刻度。
+Before you release it, predict whether our measured area will fall again.|松手之前先猜一猜，刚才量出的包围盒面积，这次还会继续变小吗？
+#1|The stubborn wire|一根不肯下移的导线
+Curious result, isn't it, when the buildings line up and the box gets taller?|有趣吧，明明三座楼的底边已经对齐，包围盒怎么反倒变高了？
+The wire is excluded from this vertical pass, so it stays at a height of seven.|这轮纵向压缩只移动模块，导线没有参与，所以它依旧停在高度为七的地方。
+Meanwhile the lowest edge moved down by one, adding a strip beneath the old box.|与此同时，最低的那条边又下降了一格，原来的包围盒下方就多出了一条带子。
+Fourteen times seven makes ninety eight, which still beats the original hundred and twenty.|十四乘七等于九十八，虽然比上一步大，和最初的一百二十相比仍然有改善。
+A sequential pass gives us a candidate, with no guarantee of the smallest possible area.|顺序式压缩给出了一个候选方案，并不能保证找到全局面积最小的方案。
+#1|Refit the wire|让导线跟上模块
+Something else changed when the buildings moved, and you can see it on the golden line.|模块移动以后，还有一个细节发生了变化，请把视线移到那条金线上。
+During the horizontal pass the wire slid left, keeping its original length of twelve.|在水平压缩时，这根导线也跟着向左滑动，仍然保持原来的十二格跨度。
+Its right tip now falls two units short of the far edge of C.|现在导线的右端离模块 C 的最右边界还差两格，仔细看这里的虚线。
+Drag that tip across to the outer edge, keeping the wire on its own track.|请把金色端点拉到最右边的边界，别改变导线所在的轨道高度。
+The two short leads show how a connection can bend as its anchor moves.|两条短引线演示了当锚点移动的时候，连接线可以怎样随之弯折。
+#1|A hard stop|间距的硬限位
+Our little example stretches a horizontal span to fit the box around the cells.|在这个小算例里，我们把水平导线的跨度调整到刚好覆盖所有模块的范围。
+Those bent leads are an illustration, and the lab checks spacing between the solid cells.|弯折的引线是帮助理解的示意图，实验里的间距检查针对的是实体模块。
+Suppose I push B one unit farther left and let it touch A.|假如现在再把模块 B 向左推一格，让它刚好碰到模块 A，会怎样呢？
+The empty street disappears, so the layout fails even though the two interiors never overlap.|中间的空隙消失了，即使两座楼的内部还没有重叠，这个布局也已经违规。
+We must restore that last unit before we can accept the result.|我们必须把最后这一格间距还回去，才能接受这份压缩结果。
+#0|Read the report|验收压缩报告
+Back at city hall, I want two separate answers before I approve this plan.|回到市政厅，在我批准这份方案之前，请分别回答两个问题。
+First, do all pairs of buildings obey the spacing rule in their final positions?|第一，逐对检查最终位置上的模块，是否都满足规定的最小间距？
+Then compare each final span with its original value, just as the lab does.|第二，按实验的做法，把最终的宽和高分别与初始数值比较。
+Here the width fell from twenty to fourteen, so at least one dimension improved.|这里的宽度从二十降到了十四，满足至少一个方向有所改善的要求。
+Legality and improvement are different tests, and we want both of them to pass.|合法性和尺寸改善是两项独立的检查，我们希望这两项都能通过。
+#0|What did we save?|最后省下多少
+For our city budget, subtract ninety eight from a hundred and twenty.|最后来算一笔城市的总账，用起点的一百二十减去终点的九十八。
+We've reclaimed twenty two squares, or about eighteen percent of the original footprint.|我们省下了二十二平方格，约占原始包围盒面积的百分之十八。
+Notice how the area tells a richer story than that single flag for improvement.|和报告里那个简单的改善标志相比，面积的变化让我们看到了更多细节。
+In the workshop you'll get a second district, where the order of the passes really matters.|在进阶工坊里，还有一片新街区等着你，先压哪个方向会真正影响结果。
+Try both orders, trace the limiting pair, and bring me the smaller legal plan.|请试一试两种顺序，找出限制移动的那对模块，把面积更小的合法方案交给我。

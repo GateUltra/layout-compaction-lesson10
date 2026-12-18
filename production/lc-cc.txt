@@ -1,0 +1,50 @@
+Sie regieren eine winzige Stadt aus Silizium.|Imagina que gobiernas una ciudad de silicio.|Vous dirigez une petite ville sur silicium.|シリコンの街の市長になってみましょう。|실리콘 도시의 시장이 되었다고 생각해 보세요.
+Drei Gebäude und ein goldener Draht stehen bereits.|Hay tres edificios y un cable dorado.|Trois bâtiments et un fil doré sont en place.|建物は三つ。上には金色の配線があります。|건물 세 채 위로 금빛 배선이 지나갑니다.
+Die Gebäude funktionieren, doch leere Straßen kosten Platz.|Los edificios funcionan, pero las calles vacías cuestan.|Les bâtiments fonctionnent, mais les rues vides coûtent cher.|建物は正常ですが、空き地にもコストがかかります。|건물은 멀쩡하지만 빈 도로도 비용이 듭니다.
+Wie viel Platz gewinnen wir bei festen Gebäudegrößen?|¿Cuánto suelo podemos recuperar sin cambiar su tamaño?|Quelle surface récupérer sans modifier leur taille ?|建物の大きさを保ち、どれだけ土地を節約できますか。|건물 크기를 유지하며 땅을 얼마나 아낄 수 있을까요?
+Das ist die Aufgabe der sequenziellen Layoutverdichtung.|Ese es el reto de la compactación secuencial.|C'est le défi de la compaction séquentielle.|これが逐次レイアウト圧縮の課題です。|이것이 순차 레이아웃 압축의 과제입니다.
+Von oben zeichnen wir das kleinste umschließende Rechteck.|Desde arriba, traza el rectángulo que lo rodea todo.|En vue de dessus, tracez le rectangle englobant minimal.|真上から見て、全体を囲む最小の矩形を描きます。|위에서 전체를 감싸는 최소 사각형을 그립니다.
+Der Chip misst 24 × 10. Wir messen die belegte Fläche.|El chip mide 24 × 10. Medimos la extensión ocupada.|La puce fait 24 × 10. On mesure la zone occupée.|チップは24×10。占有する範囲を測ります。|칩은 24 × 10입니다. 사용한 범위만 잽니다.
+Von der Unterkante von C bis zum Draht.|Desde la base de C hasta el cable superior.|Du bas de C jusqu'au fil supérieur.|Cの下端から上の配線までです。|C의 아래쪽부터 위 배선까지 잽니다.
+20 breit und 6 hoch ergeben 120 Flächeneinheiten.|20 de ancho por 6 de alto dan 120 unidades cuadradas.|20 de large et 6 de haut donnent 120 unités carrées.|幅20、高さ6で、面積は120です。|너비 20, 높이 6으로 면적은 120입니다.
+Das ist der Bezugspunkt für alle Einsparungen.|Es la referencia para calcular el ahorro.|Cette valeur servira de référence pour les gains.|以降の節約率はここが基準です。|절감률은 이 값을 기준으로 계산합니다.
+Zuerst sperren wir Y und bewegen nur entlang X.|Fija Y y mueve los bloques solo en horizontal.|Bloquez Y et déplacez les blocs horizontalement.|まずYを固定し、X方向だけに動かします。|먼저 Y를 고정하고 X 방향으로만 움직입니다.
+Beide Lücken sind je vier Einheiten breit.|Cada uno de los dos huecos mide cuatro unidades.|Les deux intervalles mesurent chacun quatre unités.|二つの隙間はそれぞれ4マスあります。|두 간격은 각각 네 칸입니다.
+Mindestens eine Einheit muss frei bleiben.|Cada calle debe conservar al menos una unidad.|Chaque rue doit garder au moins une unité libre.|それぞれ最低1マス残します。|각각 최소 한 칸은 남겨야 합니다.
+Ziehen Sie den goldenen Griff rechts nach links.|Desliza el tirador dorado derecho hacia la izquierda.|Tirez la poignée dorée de droite vers la gauche.|右の金色の取っ手を左へ動かします。|오른쪽 금빛 손잡이를 왼쪽으로 밉니다.
+Bei zwei Einsen lassen Sie los.|Suelta cuando ambas reglas indiquen uno.|Relâchez quand les deux règles indiquent un.|両方の目盛りが1になったら離します。|두 눈금이 모두 1일 때 놓으세요.
+Beginnen wir an der festen linken Kante von A.|Empecemos por el borde izquierdo fijo de A.|Partons du bord gauche fixe de A.|Aの固定された左端から見ます。|A의 고정된 왼쪽 끝부터 봅시다.
+Vier plus eins setzt B an Position fünf.|Cuatro más uno sitúan el inicio de B en cinco.|Quatre plus un placent B à cinq.|4に隙間の1を加え、Bは5からです。|너비 4에 간격 1을 더하면 B는 5에서 시작합니다.
+C beginnt bei zehn und endet bei vierzehn.|C empieza en diez y termina en catorce.|C commence à dix et finit à quatorze.|Cは10から14までです。|C는 10에서 시작해 14에서 끝납니다.
+Diese Mindestabstände bilden eine Kette im Bedingungsgraphen.|El grafo de restricciones representa esas distancias mínimas.|Le graphe de contraintes représente ces distances minimales.|最小距離の連鎖を制約グラフで表します。|제약 그래프는 이 최소 거리의 연쇄를 나타냅니다.
+Fläche 84, bei unveränderten Gebäuden.|El área baja a 84 sin reducir los edificios.|La surface tombe à 84 sans réduire les bâtiments.|建物はそのままで面積は84になりました。|건물은 그대로인데 면적이 84가 되었습니다.
+Nun fixieren wir die neuen X-Positionen.|Ahora fija las nuevas posiciones horizontales.|Figez maintenant les nouvelles positions en X.|新しいX座標を固定します。|새로운 X 좌표를 고정합니다.
+Keine zwei Gebäude teilen eine Spalte.|Ningún par de edificios comparte columna.|Aucun bâtiment ne partage une colonne avec un autre.|同じ列に重なる建物はありません。|같은 열을 차지하는 건물이 없습니다.
+Alle können bis zur Grundlinie gleiten.|Todos pueden bajar hasta la línea de base.|Tous peuvent descendre jusqu'à la ligne de base.|どの建物も基準線まで下げられます。|모든 건물을 기준선까지 내릴 수 있습니다.
+Ziehen Sie den Griff nach unten bis alle bei null stehen.|Baja el tirador hasta alinear las bases en cero.|Descendez la poignée pour aligner les bases à zéro.|取っ手を下げ、底辺を0に揃えます。|손잡이를 내려 아래쪽을 0에 맞추세요.
+Wird die Fläche wieder kleiner?|¿Volverá a disminuir el área?|La surface va-t-elle encore diminuer ?|面積はもう一度減るでしょうか。|면적이 또 줄어들까요?
+Alle stehen in einer Reihe, doch die Box ist höher.|Las bases se alinean y el rectángulo crece en altura.|Les bases sont alignées et le rectangle est plus haut.|揃えたのに矩形は高くなりました。|정렬하자 오히려 사각형이 높아졌습니다.
+Der Draht bleibt beim Y-Durchlauf auf Höhe sieben.|El cable queda fuera del paso vertical y sigue en siete.|Le fil ne bouge pas en Y. Il reste à sept.|配線はY圧縮から除外され、高さ7のままです。|배선은 Y 압축에서 제외되어 높이 7에 남습니다.
+Die untere Kante rutscht eine Einheit tiefer.|El borde inferior baja una unidad.|Le bord inférieur descend d'une unité.|下端が1マス下がり、帯が増えます。|아래쪽 경계가 한 칸 내려갑니다.
+14 × 7 sind 98, immer noch weniger als 120.|14 × 7 son 98, aún por debajo de 120.|14 × 7 donnent 98, toujours moins que 120.|14×7は98で、最初の120より小さいです。|14 × 7은 98로 처음 120보다 작습니다.
+Der sequenzielle Ablauf garantiert kein globales Minimum.|La secuencia no garantiza un mínimo global.|La méthode séquentielle ne garantit pas le minimum global.|逐次圧縮で最小面積は保証されません。|순차 압축이 최소 면적을 보장하지는 않습니다.
+Achten Sie jetzt auf die goldene Leitung.|Fíjate en el cable dorado.|Regardez à présent le fil doré.|金色の配線に注目しましょう。|금빛 배선을 보세요.
+Beim X-Schritt glitt sie nach links und blieb zwölf lang.|El cable se movió a la izquierda y mantuvo su longitud de doce.|Le fil a glissé à gauche en gardant sa longueur de douze.|配線は長さ12のまま左に移動しました。|길이 12를 유지하며 왼쪽으로 움직였습니다.
+Bis zur rechten Kante von C fehlen zwei Einheiten.|Faltan dos unidades para el extremo de C.|Il manque deux unités pour atteindre le bord droit de C.|Cの右端まで2マス足りません。|C 오른쪽 끝까지 두 칸이 부족합니다.
+Ziehen Sie das Ende auf gleicher Höhe dorthin.|Arrastra la punta hasta el borde sin cambiar de pista.|Tirez la pointe jusqu'au bord sans changer de piste.|高さを保ち、端点を右端まで引きます。|높이를 유지하고 끝점을 오른쪽 끝까지 끌어 주세요.
+Die kurzen Verbindungen folgen den Ankern.|Los cables cortos se doblan al moverse los anclajes.|Les raccords se plient quand les ancrages bougent.|短い引き出し線が移動に応じて曲がります。|고정점이 움직일 때 짧은 연결선이 꺾입니다.
+Wir passen die Drahtlänge an die Zellen an.|Ajustamos el cable al ancho ocupado por las celdas.|On ajuste le fil à la largeur des cellules.|配線の幅をセル全体に合わせます。|배선 길이를 전체 셀 너비에 맞춥니다.
+Die Bögen sind schematisch. Geprüft werden Zellabstände.|Los codos son ilustrativos. Se comprueba la separación entre celdas.|Les coudes sont illustratifs. On vérifie les écarts entre cellules.|折れ線は説明用で、検査対象はセル間隔です。|꺾인 선은 예시이며 실제 검사는 셀 간격을 봅니다.
+Was passiert, wenn B links an A stößt?|¿Qué pasa si B se mueve una unidad y toca A?|Que se passe-t-il si B touche A à gauche ?|Bをもう1マス左へ動かし、Aに接触させます。|B를 왼쪽으로 한 칸 더 밀어 A에 닿게 해 봅시다.
+Kontakt verletzt die Regel auch ohne Überlappung.|El contacto infringe la regla aunque no se solapen.|Le contact enfreint la règle même sans chevauchement.|内部が重ならなくても接触は違反です。|겹치지 않아도 닿으면 위반입니다.
+Wir müssen die letzte Einheit wiederherstellen.|Hay que recuperar esa última unidad.|Il faut rétablir cette dernière unité.|最後の1マスを戻します。|마지막 한 칸을 복원합니다.
+Für die Freigabe brauche ich zwei Antworten.|Necesito dos respuestas para aprobar el plano.|Il me faut deux réponses pour valider ce plan.|承認には二つの答えが必要です。|승인하려면 두 가지 답이 필요합니다.
+Halten alle Paare den Abstand ein?|¿Todos los pares respetan la separación?|Toutes les paires respectent-elles l'écart minimal ?|すべての組が最小間隔を守っていますか。|모든 쌍이 최소 간격을 지켰나요?
+Vergleichen wir beide Maße mit dem Anfang.|Compara cada dimensión con su valor inicial.|Comparez chaque dimension à sa valeur initiale.|幅と高さをそれぞれ元の値と比べます。|각 치수를 초기값과 비교합니다.
+Die Breite sinkt von 20 auf 14. Eine Achse verbessert sich.|El ancho baja de 20 a 14. Mejora una dimensión.|La largeur passe de 20 à 14. Une dimension a diminué.|幅が20から14へ減り、一方向で改善しました。|너비가 20에서 14로 줄어 한 방향이 개선됐습니다.
+Regeltreue und Verbesserung sind getrennte Prüfungen.|Legalidad y mejora se comprueban por separado.|Conformité et amélioration se vérifient séparément.|合法性と寸法改善は別々に検査します。|규칙 준수와 개선 여부는 따로 검사합니다.
+Ziehen Sie 98 von 120 ab.|Resta 98 de 120.|Soustrayez 98 de 120.|120から98を引きます。|120에서 98을 뺍니다.
+Wir sparen 22 Quadrate, etwa 18 Prozent.|Recuperamos 22 cuadrados, cerca del 18 por ciento.|On gagne 22 carrés, soit environ 18 pour cent.|22マス、およそ18パーセントの節約です。|22칸, 약 18퍼센트를 아꼈습니다.
+Die Fläche verrät mehr als das Verbesserungsflag.|El área cuenta más que el indicador de mejora.|La surface en dit plus que le simple indicateur de progrès.|面積には改善フラグ以上の情報があります。|면적은 개선 표시보다 더 많은 것을 알려 줍니다.
+Im nächsten Viertel zählt die Reihenfolge.|En el siguiente barrio importa el orden.|Dans le quartier suivant, l'ordre compte.|次の街区では順序が結果を左右します。|다음 구역에서는 순서가 중요합니다.
+Testen Sie beide und wählen Sie den kleineren zulässigen Plan.|Prueba ambos órdenes y entrega el plano legal más pequeño.|Essayez les deux ordres et rendez le plus petit plan conforme.|両方を試し、制約を守る小さい案を選びます。|두 순서를 시험하고 더 작은 합법적 배치를 제출하세요.
